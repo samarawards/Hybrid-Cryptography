@@ -1,0 +1,4 @@
+Secure File Sharing System demonstration
+
+This sample file is intended for a local encryption/decryption test.
+It contains no personal or confidential information.

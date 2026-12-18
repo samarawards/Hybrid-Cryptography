@@ -1,0 +1,15 @@
+test_filename_path_traversal_is_rejected (test_crypto.SecureShareTests.test_filename_path_traversal_is_rejected) ... ok
+test_invalid_nonce_length_is_rejected (test_crypto.SecureShareTests.test_invalid_nonce_length_is_rejected) ... ok
+test_metadata_tampering_is_rejected (test_crypto.SecureShareTests.test_metadata_tampering_is_rejected) ... ok
+test_missing_or_extra_field_is_rejected (test_crypto.SecureShareTests.test_missing_or_extra_field_is_rejected) ... ok
+test_passphrase_protected_keypair_generation (test_crypto.SecureShareTests.test_passphrase_protected_keypair_generation) ... ok
+test_round_trip_binary_and_empty_file (test_crypto.SecureShareTests.test_round_trip_binary_and_empty_file) ... ok
+test_round_trip_text (test_crypto.SecureShareTests.test_round_trip_text) ... ok
+test_tampered_ciphertext_is_rejected (test_crypto.SecureShareTests.test_tampered_ciphertext_is_rejected) ... ok
+test_wrong_recipient_private_key_is_rejected (test_crypto.SecureShareTests.test_wrong_recipient_private_key_is_rejected) ... ok
+test_wrong_sender_public_key_is_rejected (test_crypto.SecureShareTests.test_wrong_sender_public_key_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.505s
+
+OK

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secure-file-sharing"
+version = "1.0.0"
+description = "A hybrid-encryption prototype for authenticated secure file sharing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Educational prototype" }
+authors = [{ name = "Samara Wardasadiya" }]
+dependencies = ["cryptography>=42.0.0"]
+
+[project.scripts]
+secure-share = "secure_share.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
