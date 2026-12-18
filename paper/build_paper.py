@@ -169,7 +169,7 @@ story += [KeepTogether([P("TABLE I. CRYPTOGRAPHIC MECHANISMS", "Caption"), make_
 story += [
     P("IV. RESULTS AND DISCUSSION", "Section"),
     P("A. Functional and Security Testing", "Subsection"),
-    P("The implementation was executed with Python 3.13.5 and cryptography 46.0.4. Nine automated unit tests passed. Valid round trips recovered exact text, binary, and empty-file content. Negative tests rejected modified ciphertext and metadata, an incorrect sender key, an incorrect recipient key, missing or extra fields, a nonce of invalid length, and a filename containing path-traversal components. A separate command-line smoke test generated sender and recipient key pairs, encrypted a sample file, verified its signature, decrypted it, and confirmed byte-for-byte equality using a file comparison command.", "Body"),
+    P("The implementation was executed with Python 3.13.5 and cryptography 46.0.4. Ten automated unit tests passed. Valid round trips recovered exact text, binary, and empty-file content. Negative tests rejected modified ciphertext and metadata, an incorrect sender key, an incorrect recipient key, missing or extra fields, a nonce of invalid length, and a filename containing path-traversal components. A separate command-line smoke test generated sender and recipient key pairs, encrypted a sample file, verified its signature, decrypted it, and confirmed byte-for-byte equality using a file comparison command.", "Body"),
     P("TABLE II. FUNCTIONAL AND SECURITY TEST RESULTS", "Caption"),
 ]
 test_rows = [

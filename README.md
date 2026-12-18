@@ -133,7 +133,7 @@ secure_file_sharing/
 ├── docs/                   # threat model, architecture, test plan
 ├── examples/               # non-sensitive sample input
 ├── results/                # actual local test and benchmark evidence
-├── paper/                  # four-page IEEE-style conference paper PDF
+├── paper/                  # editable Word paper source and four-page conference PDF
 ├── README.md
 ├── requirements.txt
 ├── pyproject.toml
@@ -144,10 +144,14 @@ secure_file_sharing/
 
 The implementation and documentation were prepared with AI assistance. The student must review the cryptographic design, understand every command and source file, reproduce the tests, verify the citations, and make any required corrections before submission. AI assistance does not replace responsibility for the accuracy of code, sources, or results.
 
-## 9. GitHub publication
+## 9. Conference paper files
+
+The `paper/` directory contains the editable `Secure_File_Sharing_Conference_Paper.docx`, its four-page PDF export, and the build script. Review the student-ID and GitHub URL placeholders before submission.
+
+## 10. GitHub publication
 
 The project is initialized locally and tagged `v1.0.0`. It has no remote GitHub URL yet. Follow `docs/GITHUB_PUBLISH.md` to create the remote repository and push the tagged version. Insert the final repository URL in this README and the paper before submission.
 
-## 10. References
+## 11. References
 
 The protocol choices are based on the standards and implementation guidance listed in the conference paper and in `docs/REFERENCES.md`.
