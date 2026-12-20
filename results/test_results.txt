@@ -10,6 +10,6 @@ test_wrong_recipient_private_key_is_rejected (test_crypto.SecureShareTests.test_
 test_wrong_sender_public_key_is_rejected (test_crypto.SecureShareTests.test_wrong_sender_public_key_is_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.505s
+Ran 10 tests in 0.548s
 
 OK

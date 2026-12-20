@@ -12,3 +12,8 @@ dist/
 *.egg-info/
 paper/rendered/
 paper/contact_sheet.png
+paper/build_paper_docx.py
+paper/build_paper.py
+# Microsoft Word temporary files
+~$*.docx
+~WRL*.tmp

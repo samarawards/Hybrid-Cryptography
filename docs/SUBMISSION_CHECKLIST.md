@@ -15,11 +15,11 @@
 | At least 8 references | References [1]-[8] in paper | Complete |
 | GitHub repository URL | Must be created by student and inserted in the submission portal | Not yet complete |
 | Final version tag / commit hash | Local Git tag `v1.0.0` (after project is committed) | To be populated after commit |
-| Student name and ID | Name is included; NIM is `[INSERT STUDENT ID / NIM]` | NIM required |
+| Student name and ID | Name is included; NIM is `F1D02410023` | NIM required |
 | AI assistance disclosure | Included in README and paper reproducibility note | Complete; student must confirm accurate disclosure |
 
 ## Before upload
-1. Replace `[INSERT STUDENT ID / NIM]` in the paper and README.
+1. Replace `F1D02410023` in the paper and README.
 2. Confirm the topic with the lecturer because the RTM states that topics are subject to approval.
 3. Review and understand the source code, reproduce tests and benchmarks, and ensure the submitted version is the one uploaded to GitHub.
 4. Create/push the GitHub repository, verify lecturer access, and add the URL and commit/tag to the SPADA submission information.

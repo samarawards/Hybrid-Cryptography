@@ -1,11 +1,11 @@
 {
-  "timestamp_utc": "2026-12-18T09:08:37.597225+00:00",
+  "timestamp_utc": "2026-12-20T04:41:22.648019+00:00",
   "environment": {
-    "python": "3.13.5",
-    "cryptography": "46.0.4",
-    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
-    "processor": "not reported",
-    "logical_cpu_count": 5,
+    "python": "3.14.4",
+    "cryptography": "51.0.1",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "logical_cpu_count": 12,
     "rsa_key_bits": 3072
   },
   "method": "Mean end-to-end package encryption/decryption time; includes AES-GCM, RSA-OAEP, RSA-PSS, signature verification, and JSON/Base64 envelope processing. One temporary key pair reused for these benchmark trials; each file encryption still generates a fresh AES key and nonce.",
@@ -14,28 +14,28 @@
       "input_bytes": 1024,
       "package_json_bytes": 2928,
       "iterations": 5,
-      "encrypt_mean_ms": 1.808,
-      "decrypt_mean_ms": 1.283,
-      "encrypt_mib_per_s": 0.54,
-      "decrypt_mib_per_s": 0.761
+      "encrypt_mean_ms": 2.198,
+      "decrypt_mean_ms": 2.08,
+      "encrypt_mib_per_s": 0.444,
+      "decrypt_mib_per_s": 0.469
     },
     {
       "input_bytes": 102400,
       "package_json_bytes": 138100,
       "iterations": 5,
-      "encrypt_mean_ms": 2.66,
-      "decrypt_mean_ms": 2.761,
-      "encrypt_mib_per_s": 36.713,
-      "decrypt_mib_per_s": 35.373
+      "encrypt_mean_ms": 2.683,
+      "decrypt_mean_ms": 2.767,
+      "encrypt_mib_per_s": 36.399,
+      "decrypt_mib_per_s": 35.296
     },
     {
       "input_bytes": 1048576,
       "package_json_bytes": 1399670,
       "iterations": 5,
-      "encrypt_mean_ms": 23.129,
-      "decrypt_mean_ms": 20.101,
-      "encrypt_mib_per_s": 43.236,
-      "decrypt_mib_per_s": 49.748
+      "encrypt_mean_ms": 13.921,
+      "decrypt_mean_ms": 14.799,
+      "encrypt_mib_per_s": 71.832,
+      "decrypt_mib_per_s": 67.57
     }
   ]
 }

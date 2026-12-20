@@ -350,10 +350,10 @@ def build():
 
     add_text(doc, 'Samara Wardasadiya', size=8.8, bold=True, align=WD_ALIGN_PARAGRAPH.CENTER,
              after=1, line=1.0)
-    add_text(doc, 'Department of Informatics Engineering, Faculty of Engineering, University of Mataram, Indonesia\nStudent ID: [INSERT STUDENT ID / NIM]',
+    add_text(doc, 'Department of Informatics Engineering, Faculty of Engineering, University of Mataram, Indonesia\nStudent ID: F1D02410023',
              size=7.2, align=WD_ALIGN_PARAGRAPH.CENTER, after=3.5, line=1.0)
 
-    abstract = ('This paper presents the design, implementation, and evaluation of a command-line secure file sharing prototype that protects a file for one intended recipient while authenticating its sender. The system uses hybrid cryptography: AES-256 in Galois/Counter Mode (GCM) encrypts file contents and authenticates selected metadata; RSA-OAEP with SHA-256 wraps a fresh per-file AES key for the recipient; and RSA-PSS with SHA-256 signs the complete package. The recipient verifies the sender public-key fingerprint and signature before key unwrapping and authenticated decryption. The implementation uses Python and the cryptography library, with a JSON/Base64 package format and a documented trust model. Ten automated tests passed, covering normal text, binary and empty-file round trips, tampering, wrong keys, malformed fields, nonce length, and unsafe filename metadata. A five-repetition benchmark measured end-to-end processing at 1 KiB, 100 KiB, and 1 MiB. For a 1 MiB input, mean encryption and decryption times were 23.129 ms and 20.101 ms in the recorded environment. The results demonstrate a functional educational prototype while identifying limitations including in-memory processing, public-key trust distribution, replay handling, and lack of post-quantum security.')
+    abstract = ('This paper presents the design, implementation, and evaluation of a command-line secure file sharing prototype that protects a file for one intended recipient while authenticating its sender. The system uses hybrid cryptography: AES-256 in Galois/Counter Mode (GCM) encrypts file contents and authenticates selected metadata; RSA-OAEP with SHA-256 wraps a fresh per-file AES key for the recipient; and RSA-PSS with SHA-256 signs the complete package. The recipient verifies the sender public-key fingerprint and signature before key unwrapping and authenticated decryption. The implementation uses Python and the cryptography library, with a JSON/Base64 package format and a documented trust model. Ten automated tests passed, covering normal text, binary and empty-file round trips, tampering, wrong keys, malformed fields, nonce length, and unsafe filename metadata. A five-repetition benchmark measured end-to-end processing at 1 KiB, 100 KiB, and 1 MiB. For a 1 MiB input, mean encryption and decryption times were 13.921 ms and 14.799 ms in the recorded environment. The results demonstrate a functional educational prototype while identifying limitations including in-memory processing, public-key trust distribution, replay handling, and lack of post-quantum security.')
     add_rich(doc, [('Abstract - ', True, False), (abstract, False, False)], size=7.6,
              after=2.5, line=1.0)
     add_rich(doc, [('Keywords - ', True, False), ('secure file sharing, AES-GCM, RSA-OAEP, RSA-PSS, hybrid encryption', False, False)],
@@ -410,7 +410,7 @@ def build():
     page_break(doc)
     add_heading(doc, 'IV. RESULTS AND DISCUSSION')
     add_heading(doc, 'A. Functional and Security Testing', 'sub')
-    add_text(doc, 'The implementation was executed with Python 3.13.5 and cryptography 46.0.4. Ten automated unit tests passed. Valid round trips recovered exact text, binary, and empty-file content. Negative tests rejected modified ciphertext and metadata, an incorrect sender key, an incorrect recipient key, missing or extra fields, a nonce of invalid length, and a filename containing path-traversal components. A separate command-line smoke test generated sender and recipient key pairs, encrypted a sample file, verified its signature, decrypted it, and confirmed byte-for-byte equality using a file comparison command.')
+    add_text(doc, 'The implementation was executed with Python 3.14.4 and cryptography 51.0.1. Ten automated unit tests passed. Valid round trips recovered exact text, binary, and empty-file content. Negative tests rejected modified ciphertext and metadata, an incorrect sender key, an incorrect recipient key, missing or extra fields, a nonce of invalid length, and a filename containing path-traversal components. A separate command-line smoke test generated sender and recipient key pairs, encrypted a sample file, verified its signature, decrypted it, and confirmed byte-for-byte equality using a file comparison command.')
     add_caption(doc, 'TABLE II. FUNCTIONAL AND SECURITY TEST RESULTS')
     add_data_table(doc, [
         ['Test group', 'Cases', 'Observed result'],
@@ -421,13 +421,13 @@ def build():
         ['Overall', '10 automated tests', '10/10 PASS'],
     ], [0.72, 1.20, 1.38], font_size=6.5)
     add_heading(doc, 'B. Performance Benchmark', 'sub')
-    add_text(doc, 'The benchmark measured end-to-end package encryption and decryption, including AES-GCM, RSA-OAEP, RSA-PSS signing and verification, and JSON/Base64 processing. A single temporary RSA-3072 sender/recipient key pair was reused across five repetitions per data size; each individual file encryption still generated a fresh AES key and nonce. The environment reported Python 3.13.5, cryptography 46.0.4, Linux x86_64 (kernel 6.18.64, glibc 2.41), and five logical CPUs. The processor model was not exposed by the runtime.')
+    add_text(doc, 'The benchmark measured end-to-end package encryption and decryption, including AES-GCM, RSA-OAEP, RSA-PSS signing and verification, and JSON/Base64 processing. A single temporary RSA-3072 sender/recipient key pair was reused across five repetitions per data size; each individual file encryption still generated a fresh AES key and nonce. The environment reported Python 3.14.4, cryptography 51.0.1, Windows 11 (build 10.0.26300), and 12 logical CPUs. The processor was AMD64 Family 25 Model 68 Stepping 1 (AuthenticAMD).')
     add_caption(doc, 'TABLE III. MEAN END-TO-END PERFORMANCE (FIVE RUNS)')
     add_data_table(doc, [
         ['Input', 'Package', 'Encrypt', 'Decrypt'],
-        ['1 KiB', '2,928 B', '1.808 ms', '1.283 ms'],
-        ['100 KiB', '138,100 B', '2.660 ms', '2.761 ms'],
-        ['1 MiB', '1,399,670 B', '23.129 ms', '20.101 ms'],
+        ['1 KiB', '2,928 B', '2.198 ms', '2.080 ms'],
+        ['100 KiB', '138,100 B', '2.683 ms', '2.767 ms'],
+        ['1 MiB', '1,399,670 B', '13.921 ms', '14.799 ms'],
     ], [0.52, 0.72, 0.90, 0.90], font_size=6.5)
     column_break(doc)
     add_text(doc, 'For a 1 MiB file, mean encryption throughput was 43.236 MiB/s and mean decryption throughput was 49.748 MiB/s. The small 1 KiB case shows proportionally larger fixed cryptographic and serialization overhead. At 1 MiB, the JSON package occupied 1,399,670 bytes, reflecting Base64 expansion and envelope metadata. These measurements are local observations from five runs, not confidence intervals or a general benchmark claim.')
@@ -439,7 +439,7 @@ def build():
     # Page 4.
     page_break(doc)
     add_heading(doc, 'V. CONCLUSION')
-    add_text(doc, 'This paper presented SFS, an implemented secure file-sharing prototype combining AES-256-GCM, RSA-OAEP, RSA-PSS, and SHA-256 key fingerprints. The sender creates a fresh AES key per file, encrypts the file, wraps the AES key for the intended recipient, and signs the complete envelope. The recipient verifies the sender key and signature before unwrapping the AES key and authenticating the ciphertext. The implementation passed all ten automated tests and a separate end-to-end command-line smoke test. The local five-run benchmark recorded 23.129 ms mean encryption and 20.101 ms mean decryption for a 1 MiB file.')
+    add_text(doc, 'This paper presented SFS, an implemented secure file-sharing prototype combining AES-256-GCM, RSA-OAEP, RSA-PSS, and SHA-256 key fingerprints. The sender creates a fresh AES key per file, encrypts the file, wraps the AES key for the intended recipient, and signs the complete envelope. The recipient verifies the sender key and signature before unwrapping the AES key and authenticating the ciphertext. The implementation passed all ten automated tests and a separate end-to-end command-line smoke test. The local five-run benchmark recorded 13.921 ms mean encryption and 14.799 ms mean decryption for a 1 MiB file.')
     add_text(doc, 'The results satisfy the prototype\'s functional objectives but do not establish readiness for production use. Future work should add streaming support, multiple recipients, replay protection, certificate-based identity validation, key revocation and rotation, stronger operational controls, and evaluation across additional hardware platforms. The trustworthiness of sender identity remains dependent on the out-of-band authentication of public keys.')
     add_text(doc, 'A further improvement is to define a versioned interoperable container and add explicit limits for package size and parsing resource use. Deployment evaluation should include larger datasets, multiple machines, key-loss and recovery procedures, authenticated key discovery, and independent review of error handling. The current benchmark is intended to be reproducible, not to imply that the measured times will generalize to other devices.')
     add_text(doc, 'The repository accompanies the paper with the CLI source, dependency manifest, sample input, unit tests, benchmark script, actual test log, benchmark JSON, and the threat model. The implementation used AI assistance for drafting and development; the student remains responsible for source verification, understanding, reproducing tests, and complying with the course disclosure requirement.')
@@ -459,7 +459,7 @@ def build():
     for ref in references:
         add_text(doc, ref, size=6.8, align=WD_ALIGN_PARAGRAPH.LEFT,
                  after=1.25, line=1.0, left=0.11, first=-0.11)
-    add_text(doc, 'Reproducibility note: GitHub repository URL: [INSERT AFTER PUSHING THE REPOSITORY]. Local release tag: v1.0.0. Source code, user manual, tests, benchmark output, and threat model accompany this paper. Replace the student-ID placeholder and repository URL before submission.',
+    add_text(doc, 'Reproducibility note: GitHub repository URL: https://github.com/samarawards/Hybrid-Cryptography. Local release tag: v1.0.0. Source code, user manual, tests, benchmark output, and threat model accompany this paper. Replace the student-ID placeholder and repository URL before submission.',
              size=6.5, italic=True, align=WD_ALIGN_PARAGRAPH.LEFT, before=2, after=0.5, line=1.0)
 
     # Core properties and metadata.
