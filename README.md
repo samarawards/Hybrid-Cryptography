@@ -8,7 +8,7 @@
 **Course:** Cryptography and Information Security (MKL1304132)  
 **Project topic:** Secure File Sharing System (RTM suggested topic no. 3)
 
-> **Status:** Runnable educational prototype, repository published at https://github.com/samarawards/Hybrid-Cryptography. The recorded Windows 11 test and benchmark evidence is included under `results/`. Re-run the tests on the assessment machine before submission.
+> **Status:** Runnable educational prototype, repository published at https://github.com/samarawards/Hybrid-Cryptography. The recorded Windows 11 test and benchmark evidence is included under `results/`.
 
 ## 1. Overview
 
