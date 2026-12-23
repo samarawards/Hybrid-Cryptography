@@ -133,25 +133,9 @@ secure_file_sharing/
 ├── docs/                   # threat model, architecture, test plan
 ├── examples/               # non-sensitive sample input
 ├── results/                # actual local test and benchmark evidence
-├── paper/                  # editable Word paper source and four-page conference PDF
+├── recovered/
 ├── README.md
 ├── requirements.txt
 ├── pyproject.toml
 └── .gitignore
 ```
-
-## 8. Reproducibility and AI-use disclosure
-
-The implementation and documentation were prepared with AI assistance. The student must review the cryptographic design, understand every command and source file, reproduce the tests, verify the citations, and make any required corrections before submission. AI assistance does not replace responsibility for the accuracy of code, sources, or results.
-
-## 9. Conference paper files
-
-The `paper/` directory contains the editable `Secure_File_Sharing_Conference_Paper.docx`, its four-page PDF export, and the build script. The paper records student ID F1D02410023 and the published GitHub repository URL.
-
-## 10. GitHub publication
-
-The repository is published at https://github.com/samarawards/Hybrid-Cryptography. The `main` branch tracks `origin/main`. Ensure the final updated files are committed and pushed before submission.
-
-## 11. References
-
-The protocol choices are based on the standards and implementation guidance listed in the conference paper and in `docs/REFERENCES.md`.
