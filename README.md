@@ -5,8 +5,8 @@
 **Student ID:** `F1D02410023`  
 **GitHub URL:** https://github.com/samarawards/Hybrid-Cryptography  
 **Release:** `v1.0.0`  
-**Course:** Cryptography and Information Security (MKL1304132)  
-**Project topic:** Secure File Sharing System (RTM suggested topic no. 3)
+**Course:** Cryptography and Information Security 
+**Project topic:** Secure File Sharing System
 
 > **Status:** Runnable educational prototype, repository published at https://github.com/samarawards/Hybrid-Cryptography. The recorded Windows 11 test and benchmark evidence is included under `results/`.
 
